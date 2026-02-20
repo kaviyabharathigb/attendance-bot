@@ -1,0 +1,17 @@
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Local secrets/tokens
+credentials.json
+oauth.json
+token.json
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
